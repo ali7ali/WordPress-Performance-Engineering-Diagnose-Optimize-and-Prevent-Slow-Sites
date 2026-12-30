@@ -1,5 +1,10 @@
 # Reproduce the Lesson 4 lab
 
+🎬 **Watch the lesson:** https://youtu.be/dAc_d_T0ty0  
+▶️ **Full playlist:** https://youtube.com/playlist?list=PLb08u3hzX6fmSB91z4Cxe8JXttkUqdqbM
+
+---
+
 In Lesson 4, a page cache lets a public page handle about 21 times more requests per second under load, and does nothing for the cart. Storing one result removes 255 repeated database queries. And the cache keeps showing an old price after it was changed. These files let you repeat all four measurements on your own local site.
 
 **Local teaching lab only. Never install `cache-demo.php` on a live site.**

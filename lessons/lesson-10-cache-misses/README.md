@@ -1,5 +1,10 @@
 # Your Cache Is On. Why Are Visitors Still Waiting?
 
+🎬 **Watch the lesson:** https://youtu.be/15kGUSwnd50  
+▶️ **Full playlist:** https://youtube.com/playlist?list=PLb08u3hzX6fmSB91z4Cxe8JXttkUqdqbM
+
+---
+
 **The rule for Hummingbird** (Caching, Page Caching, Exclude URL strings, on a new line):
 
 ```

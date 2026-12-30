@@ -1,5 +1,10 @@
 # Too Many WordPress Plugins? I Measured Ten Against One
 
+🎬 **Watch the lesson:** https://youtu.be/EI3imgk-yoY  
+▶️ **Full playlist:** https://youtube.com/playlist?list=PLb08u3hzX6fmSB91z4Cxe8JXttkUqdqbM
+
+---
+
 Find the plugin or theme that costs the most.
 
 **Use a local test site only. The demo plugin and the child theme have a mistake on purpose.**

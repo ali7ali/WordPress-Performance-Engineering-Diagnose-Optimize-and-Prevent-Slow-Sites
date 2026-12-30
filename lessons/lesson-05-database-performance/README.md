@@ -1,5 +1,10 @@
 # WordPress Database: The Query Count Is Not the Cost
 
+🎬 **Watch the lesson:** https://youtu.be/_BSncAGW8Yc  
+▶️ **Full playlist:** https://youtube.com/playlist?list=PLb08u3hzX6fmSB91z4Cxe8JXttkUqdqbM
+
+---
+
 Three database mistakes, and how to find and fix them.
 
 **Use a local test site only.**

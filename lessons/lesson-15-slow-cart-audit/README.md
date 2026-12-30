@@ -1,5 +1,10 @@
 # Slow WooCommerce Cart After an Update: Find the Real Cause
 
+🎬 **Watch the lesson:** https://youtu.be/1HkXWhXHpVU  
+▶️ **Full playlist:** https://youtube.com/playlist?list=PLb08u3hzX6fmSB91z4Cxe8JXttkUqdqbM
+
+---
+
 - `exercise.md`: the case, for you to try first. `report.md`: a worked answer.
 - `course-wrap/`: the training extension. It has a slow version and a wrong cache on purpose. **Never install it on a public site.**
 - `lab-tools/install.ps1` and `lab-tools/scale.php`: set up the extension and add 240 test products. Make a backup first.
